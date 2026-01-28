@@ -4,6 +4,11 @@
   "description": "Complete X (Twitter) algorithm mastery - engagement weights, viral formulas, shadow ban avoidance, thread optimization, and growth strategies.",
   "author": "lxgicstudios",
   "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "x-mastery": "cli.js"
+  },
   "keywords": [
     "x",
     "twitter",
@@ -21,6 +26,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/LXGIC-Studios/x-mastery"
+    "url": "git+https://github.com/LXGIC-Studios/x-mastery.git"
+  },
+  "homepage": "https://github.com/LXGIC-Studios/x-mastery#readme",
+  "bugs": {
+    "url": "https://github.com/LXGIC-Studios/x-mastery/issues"
   }
 }
